@@ -1,0 +1,3 @@
+Create app
+------------
+	npx create-next-app@latest my-app --yes
