@@ -1,5 +1,4 @@
 import { PokemonGrid, PokemonsResponse, SimplePokemon } from "@/app/pokemons";
-import Image from "next/image";
 
 const getPokemons = async(limit = 20, offset = 0):Promise<SimplePokemon[]> => {
 
@@ -10,6 +9,8 @@ const getPokemons = async(limit = 20, offset = 0):Promise<SimplePokemon[]> => {
         id: pokemon.url.split('/').at(-2)!,
         name: pokemon.name
     }))
+
+    throw new Error('this is an error')
 
     return pokemons;
 }

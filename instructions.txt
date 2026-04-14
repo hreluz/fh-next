@@ -1,3 +1,9 @@
 Create app
 ------------
 	npx create-next-app@latest my-app --yes
+
+
+Error Handler
+-------------
+	https://nextjs.org/docs/app/getting-started/error-handling
+	https://nextjs.org/docs/app/api-reference/file-conventions/error
